@@ -16,8 +16,8 @@ Should you be stuck without Wi-Fi, and no connection to the Times servers, I thr
 
 This was a super-fast coded project, and I don't even really know Swift that well - as you can probably tell.
 
-[The workings|Workings]
+[[The workings|Workings]]
 
-[Future ideas|Future]
+[[Future ideas|Future]]
 
  
