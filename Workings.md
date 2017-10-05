@@ -1,4 +1,4 @@
-#The Workings#
+# The Workings
 
 **API**
 
@@ -25,6 +25,8 @@ When generating:
 * Put the cursor on the anchor
 * output the current symbol, choose the next one randomly from the list of next symbols.
 * repeat until you hit an anchor again, or you feel like stopping.
+
+# The Future?
 
 These symbols can be much more sophisticated, because they could be using more context than just the last words, for instance, parts of speech, the famous GLOVE database, what sentence/paragraph/story it was found in, other metrics and rankings, for instance, how often has this word already been used. Also, if we can get a more or less real grammar in a tree, there could be a choice of sentence structure thats filled out with varying amounts of variation, that is
 ```
